@@ -1,0 +1,146 @@
+
+.cc {
+    box-shadow: 0 10px 30px rgba(119, 249, 119, 0.5);
+}
+
+.navbar a {
+    position: relative;
+    text-decoration: none;
+    color: black;
+}
+
+.navbar a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0;
+    height: 2px;
+    background-color: green;
+    transition: 0.3s;
+}
+
+.navbar a:hover::after {
+    width: 100%;
+}
+.vv {
+    color: white;
+    text-shadow: 
+        0 0 5px #00ff00,
+        0 0 10px #00ff00,
+        0 0 20px #00ff00;
+}
+
+
+.mm {
+    color: white;
+    text-shadow: 
+        0 0 5px #00ff00,
+        0 0 10px #00ff00,
+        0 0 20px #00ff00;
+}
+
+.footer {
+    background-color: #faf5f5;
+    padding: 20px;
+    text-align: center;
+}
+
+.footer p {
+    color: #aaa;
+    font-size: 14px;
+}
+
+.heart {
+    color: #00ff00;
+    text-shadow: 0 0 10px #00ff00;
+    animation: glow 1s infinite alternate;
+}
+
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 5px #00ff00;
+    }
+    to {
+        text-shadow: 0 0 20px #00ff00;
+    }
+}
+
+.heart {
+    color: #00ff00;
+    text-shadow: 0 0 10px #00ff00;
+}
+
+
+body {
+  background-color: #f8f9fa;
+  color: black;
+}
+
+
+.dark-mode {
+  background-color: #121212 !important;
+  color: white !important;
+}
+
+
+.dark-mode section {
+  background-color: #121212 !important;
+  color: white !important;
+}
+
+.dark-mode .hero {
+  background: #121212 !important;
+  color: white !important;
+}
+
+
+.dark-mode .navbar {
+  background-color: #000 !important;
+}
+
+
+.dark-mode .card {
+  background-color: #1e1e1e !important;
+  color: white !important;
+}
+
+
+.dark-mode .form-control {
+  background-color: #333 !important;
+  color: white !important;
+}
+
+
+.dark-mode .footer {
+  background-color: #000 !important;
+  color: white !important;
+}
+
+body {
+  color: black;
+  transition: 0.4s;
+}
+
+
+.dark-mode {
+  color: white !important;
+}
+
+
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode h3,
+.dark-mode h4,
+.dark-mode p,
+.dark-mode span,
+.dark-mode a {
+  color: white !important;
+}
+
+
+.dark-mode .hero {
+  background-color: #121212 !important;
+  color: white !important;
+}
